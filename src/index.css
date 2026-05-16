@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+@theme {
+  --color-orange-400: hsl(12, 88%, 59%);
+  --color-blue-950: hsl(228, 39%, 23%);
+
+  --color-gray-950: hsl(233, 12%, 13%);
+  --color-orange-50: hsl(13, 100%, 96%);
+  --color-gray-50: hsl(0, 0%, 98%);
+
+  --font-sans: "Be Vietnam Pro", sans-serif;
+
+  --text-base: 16px;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-gray-50);
+  color: var(--color-gray-950);
+  font-size: var(--text-base);
+}
